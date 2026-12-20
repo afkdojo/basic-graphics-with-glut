@@ -1,6 +1,6 @@
 # Basic Graphics with GLUT
 
-[![Hits](https://hits.sh/github.com/vmsaif/basic-graphics-with-glut.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/basic-graphics-with-glut/)
+[![Hits](https://hits.sh/github.com/afkdojo/basic-graphics-with-glut.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/basic-graphics-with-glut/)
 
 This project showcases various basic graphics techniques using GLUT. Users can choose from four distinct programs, each demonstrating a unique graphics technique or transformation.
 
@@ -18,7 +18,7 @@ This project showcases various basic graphics techniques using GLUT. Users can c
 Clone this repository to your local machine with:
 
 ```bash
-git clone https://github.com/vmsaif/basic-graphics-with-glut
+git clone https://github.com/afkdojo/basic-graphics-with-glut
 ```
 
 ### Visual Studio
